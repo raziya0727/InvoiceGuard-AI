@@ -36,3 +36,7 @@ npm start
 ```
 
 In another terminal, run `npm run test:browser`. Set `CAPTURE=1` to reproduce the [screenshots](screenshots/). The optional fixture generator requires Pillow, reportlab and DejaVu Sans.
+
+## Hosted verification
+
+The Cloudflare Worker returned HTTP 200 for database health. Against the public API, a synthetic draft returned 201, approval returned 200, a separate list read returned the persisted approval, and audit returned two revisions. A second workspace got 404 for the first workspace's invoice. A distinct synthetic PDF for the same supplier and invoice number saved as a draft, but an approval attempt returned 409. The API's preflight response allowed only the configured hosted frontend origin.
