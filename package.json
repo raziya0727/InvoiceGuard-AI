@@ -1,0 +1,34 @@
+{
+  "name": "invoiceguard-ai",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test tests/api.test.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node backend/local.js",
+    "check": "tsc --noEmit",
+    "test:browser": "node tests/verify.mjs",
+    "build:worker": "node scripts/build-worker.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "tesseract.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.25.12",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^6.4.6"
+  }
+}
