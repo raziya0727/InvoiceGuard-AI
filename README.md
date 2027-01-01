@@ -1,4 +1,4 @@
-# InvoiceGuard AI: [Candidate name]
+# InvoiceGuard AI: Shaik Raziya Sulthana
 
 ## The problem, in my words
 
