@@ -10,7 +10,7 @@
 ## Links
 
 - [GitHub repository](https://github.com/raziya0727/InvoiceGuard-AI)
-- [Live app](https://invoiceguard-ai.imaginativestarfish16.chatgpt.site)
+- [Live app](https://raziya0727.github.io/InvoiceGuard-AI/)
 - [Captioned demo](https://invoiceguard-ai.imaginativestarfish16.chatgpt.site/InvoiceGuard_AI_Demo.mp4)
 
 This is a synthetic-data prototype. Production adoption depends on the questions in the council note and the limitations in the architecture document.
