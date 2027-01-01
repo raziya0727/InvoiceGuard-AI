@@ -49,4 +49,4 @@ Use approved, redacted council documents to measure field-level precision, clerk
 
 ## Demo: [Watch the 3–5 minute walkthrough](https://invoiceguard-ai.imaginativestarfish16.chatgpt.site/InvoiceGuard_AI_Demo.mp4)
 
-[Open InvoiceGuard AI](https://invoiceguard-ai.imaginativestarfish16.chatgpt.site).
+[Open InvoiceGuard AI](https://raziya0727.github.io/InvoiceGuard-AI/).
