@@ -62,7 +62,9 @@ function record(row) {
 
 export async function handle(request, db, config = {}) {
   const origin = request.headers.get('Origin');
-  const cors = origin && config.origin === origin ? {
+  const allowedOrigins = [config.origin, ...(config.additionalOrigins ?? [])].filter(Boolean);
+  const allowed = origin && allowedOrigins.includes(origin);
+  const cors = allowed ? {
     'Access-Control-Allow-Origin': origin, 'Vary': 'Origin',
     'Access-Control-Allow-Headers': 'Authorization, Content-Type',
     'Access-Control-Allow-Methods': 'GET, POST, PATCH, OPTIONS'
@@ -70,7 +72,7 @@ export async function handle(request, db, config = {}) {
   const headers = { ...cors, 'Cache-Control': 'no-store' };
   const reply = (value, status = 200) => Response.json(value, { status, headers });
   const url = new URL(request.url);
-  if (origin && config.origin && origin !== config.origin && origin !== url.origin) return reply({ error: 'Origin is not accepted.' }, 403);
+  if (origin && allowedOrigins.length && !allowed && origin !== url.origin) return reply({ error: 'Origin is not accepted.' }, 403);
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers });
   try {
     if (url.pathname === '/api/health' && request.method === 'GET') {
